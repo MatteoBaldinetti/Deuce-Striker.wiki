@@ -14,6 +14,7 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 ## Vincent ROURE
 
 ## Ylan TCHUGOMTSEU
+Avant ce projet, mes connaissances Unity se limitaient aux jeux 3D et un peu de Script en C#.
 
 
 # Contribution
@@ -22,7 +23,7 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 - Recherche d'assets (musiques, textures...)
 
 ## Makine MHOUMADI
-- Modèle 3D de la requette
+- Modèle 3D de la raquette
 - Direction artistique (logo, police, couleur...)
 
 ## Vincent ROURE
