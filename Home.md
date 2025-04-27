@@ -33,5 +33,5 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 
 # Autocritiques
 Certaines tâches auraient pu être faite en amont plutôt qu'au dernier moment car on c'est retrouvé à certain moment presser par le temps et à terminer des choses quelques minutes avant la fermeture des dépôts.
-<br>
+<br><br>
 La répartition des tâches n'a pas toujours été optimale.
