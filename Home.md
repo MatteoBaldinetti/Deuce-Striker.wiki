@@ -32,5 +32,5 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 - Création de modèle 3D
 
 # Autocritiques
-Certaines tâches auraient pu être faite en amont plutôt qu'au dernier moment.\n
+Certaines tâches auraient pu être faite en amont plutôt qu'au dernier moment.\
 La répartition des tâches n'a pas toujours été optimale.
