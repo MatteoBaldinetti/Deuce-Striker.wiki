@@ -17,6 +17,13 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 
 
 # Contribution
+## Mattéo BALDINETTI
+
+## Makine MHOUMADI
+
+## Vincent ROURE
+
+## Ylan TCHUGOMTSEU
 
 
 # Autocritiques
