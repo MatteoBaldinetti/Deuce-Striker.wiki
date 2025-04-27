@@ -40,4 +40,4 @@ La répartition des tâches n'a pas toujours été optimale.
 Il aurait été favorable à l'organisation du jeu d'avoir plus de réunion afin de mieux identifier les fonctionnalités primordiale et secondaire.
 Malgré cela, le groupe à réussi à communiquer efficacement entre eux afin d'optimiser sa progression.
 <br><br>
-Par rapport au jeu, on peut facilement identifier la physique de la balle comme une problèmatique. Chute trop rapide, détection buggé, vitesse imprévisible, ces quelques défauts pourrais probablement être réglé si l'équipe avait une meilleurs compréhension de la physique et des mécanique de mouvement dans Unity VR.
+Par rapport au jeu, on peut facilement identifier la physique de la balle comme une problématique. Chute trop rapide, détection buggé, vitesse imprévisible, ces quelques défauts pourraient probablement être réglés si l'équipe avait une meilleur compréhension de la physique et des mécaniques de mouvement dans Unity VR.
