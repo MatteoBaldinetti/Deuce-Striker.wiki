@@ -18,12 +18,17 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 
 # Contribution
 ## Mattéo BALDINETTI
+- Développement du jeu
+- Recherche d'assets (musiques, textures...)
 
 ## Makine MHOUMADI
+- Modèle 3D de la requette
+- Direction artistique (logo, police, couleur...)
 
 ## Vincent ROURE
+- Développement du jeu
 
 ## Ylan TCHUGOMTSEU
-
+- Création de modèle 3D
 
 # Autocritiques
