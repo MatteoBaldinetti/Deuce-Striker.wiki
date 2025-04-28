@@ -10,6 +10,7 @@
 J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'avais jamais expérimenté la création d'un jeu en VR sur Unity.
 
 ## Makine MHOUMADI
+Ce jeu est ma  première experience 100% autonome sur unity, les projets que j'ai réalisé précédemment était des TP guidé dans lesquels j'ai aquis les bases.   
 
 ## Vincent ROURE
 J'ai développé des projets sur Unity pour mes cours mais ce n'était que les fondamentaux, voulant devenir Game Developer plus tard, je m'entraine avec Unity et C# a développé des petits projets grâce aux cours Unity Learn.
