@@ -12,6 +12,7 @@ J'avais déjà développer des jeux sur Unity dans le cadre des cours mais je n'
 ## Makine MHOUMADI
 
 ## Vincent ROURE
+J'ai développé des projets sur Unity pour mes cours mais ce n'était que les fondamentaux, voulant devenir Game Developer plus tard, je m'entraine avec Unity et C# a développé des petits projets grâce aux cours Unity Learn.
 
 ## Ylan TCHUGOMTSEU
 Avant ce projet, mes connaissances Unity se limitaient aux jeux 3D et un peu de Script en C#.
